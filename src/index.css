@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fond: #101418;
+  --color-panneau: #1a2027;
+  --color-ligne: #2a323c;
+  --color-effort: #ff5a36;
+  --color-repos: #3cc8e6;
+}
